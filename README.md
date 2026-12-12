@@ -31,9 +31,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 # ========== CONFIG ==========
 SITES_FILE = 'sites_master.csv'
-FREQUENCY = '15Min'                               # '15Min' | '1Hr' | '1Day'
+FREQUENCY = '1Hr'                               # '15Min' | '1Hr' | '1Day'
 YEARS = [str(y) for y in range(2026, 2016, -1)]   # 2026 .. 2017
-VALIDATE = True                                   # HEAD-check each link; drop missing ones
+VALIDATE = False                                   # HEAD-check each link; drop missing ones
 MAX_WORKERS = 16                                  # parallelism for validation
 SEED_FROM_EXISTING = True                         # reuse verified filenames from an existing master
 
